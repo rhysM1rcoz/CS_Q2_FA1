@@ -1,0 +1,50 @@
+
+#wrapper {
+    width: 80%;
+    margin: auto;
+    background-color: #F5F5F5;
+}
+
+header {
+    background-color: #1A237E;
+    text-align: center;
+    color: white;
+}
+
+h1{
+    padding-top: 10px ;
+    margin-bottom: 0;
+}
+
+nav {
+    float: right;
+    background-color: azure;
+    width: 230px;
+    margin-right: 10px;
+    margin-left: 10px;
+    padding: 5px;
+    border: 1px solid;
+}
+
+main {
+    margin-left: 10px;
+}
+
+aside {
+    margin-left: 10px;
+}
+
+footer {
+    background-color: #1A237E;
+    color: 	#E0E0E0;
+    text-align: center;
+    border: 2px solid black;
+}
+
+a:hover {
+    color: pink;
+}
+
+a:visited {
+    color: green;
+}
